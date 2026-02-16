@@ -190,7 +190,7 @@ export default function Home() {
       <div className="fixed top-0 left-0 w-full bg-black border-b border-neutral-800 z-50">
         <div className="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
           <span className="font-semibold">
-            YIC Python Round – Time Limit: 35 Minutes
+            YIC Education Technology Round – Time Limit: 35 Minutes
           </span>
 
           <span
